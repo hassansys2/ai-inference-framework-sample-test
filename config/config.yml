@@ -1,0 +1,18 @@
+models:
+  - name: "distilbert-base-uncased"
+    local_name: "distilbert-base-uncased"
+    type: "text"
+    task: "sequence_classification"
+    backend: "onnx"
+    provider: "CPUExecutionProvider"
+    optimization_level: 99
+    quantized: false
+
+  - name: "google/vit-base-patch16-224"
+    local_name: "vit-base-patch16-224"
+    type: "image"
+    task: "image_classification"
+    backend: "onnx"
+    provider: "CPUExecutionProvider"
+    optimization_level: 99
+    quantized: false
